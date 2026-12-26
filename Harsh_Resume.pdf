@@ -1,0 +1,146 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R /F3 7 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4358 >>
+stream
+0.04 g 0.00 833.89 595.28 8.00 re f
+0.04 g
+BT /F2 26 Tf 48.00 789.89 Td (Harsh) Tj ET
+0.30 g
+BT /F1 10.5 Tf 48.00 771.89 Td (Aspiring Software Developer  |  B.Tech Information Technology) Tj ET
+0.18 g
+BT /F1 9 Tf 48.00 756.89 Td (Email: harshkaviyaa1629@gmail.com  |  Phone: 8668121481) Tj ET
+0.26 g
+BT /F1 8.4 Tf 48.00 743.89 Td (GitHub: https://github.com/Harsh-1600  |  LinkedIn: https://www.linkedin.com/in/harsh-palaniappan-08b4a4382) Tj ET
+0.08 G 1.20 w
+48.00 731.89 m 547.28 731.89 l S
+0.05 g
+BT /F2 9.2 Tf 48.00 705.89 Td (SUMMARY) Tj ET
+0.12 G 0.90 w
+48.00 699.89 m 547.28 699.89 l S
+0.18 g
+BT /F1 9.6 Tf 48.00 684.89 Td (B.Tech Information Technology student at M. Kumarasamy College of Engineering \(2025-2029\) focused on software) Tj ET
+0.18 g
+BT /F1 9.6 Tf 48.00 671.09 Td (development, website development, and programming. Committed to strengthening problem-solving fundamentals across) Tj ET
+0.18 g
+BT /F1 9.6 Tf 48.00 657.29 Td (C, C++, Java, and Python while building modern, responsive React.js web interfaces.) Tj ET
+0.05 g
+BT /F2 9.2 Tf 48.00 623.49 Td (EDUCATION) Tj ET
+0.12 G 0.90 w
+48.00 617.49 m 547.28 617.49 l S
+0.05 g
+BT /F2 10.5 Tf 48.00 602.49 Td (B.Tech Information Technology) Tj ET
+0.28 g
+BT /F2 9 Tf 445.28 602.49 Td (2025 - 2029  \(Pursuing\)) Tj ET
+0.24 g
+BT /F1 9.5 Tf 48.00 588.99 Td (M. Kumarasamy College of Engineering) Tj ET
+0.05 g
+BT /F2 10.5 Tf 48.00 570.99 Td (Higher Secondary Schooling) Tj ET
+0.28 g
+BT /F2 9 Tf 501.28 570.99 Td (Completed) Tj ET
+0.24 g
+BT /F1 9.5 Tf 48.00 557.49 Td (Kongunadu Matric Higher Secondary School) Tj ET
+0.05 g
+BT /F2 9.2 Tf 48.00 529.49 Td (TECHNICAL SKILLS) Tj ET
+0.12 G 0.90 w
+48.00 523.49 m 547.28 523.49 l S
+0.08 g
+BT /F2 9.5 Tf 48.00 508.49 Td (Programming Languages:) Tj ET
+0.20 g
+BT /F1 9.5 Tf 183.00 508.49 Td (C, C++, Java, Python) Tj ET
+0.08 g
+BT /F2 9.5 Tf 48.00 493.99 Td (Web Development:) Tj ET
+0.20 g
+BT /F1 9.5 Tf 183.00 493.99 Td (HTML, CSS, JavaScript, React.js) Tj ET
+0.08 g
+BT /F2 9.5 Tf 48.00 479.49 Td (Tools & Technologies:) Tj ET
+0.20 g
+BT /F1 9.5 Tf 183.00 479.49 Td (VS Code, Git, GitHub) Tj ET
+0.08 g
+BT /F2 9.5 Tf 48.00 464.99 Td (Core Interests:) Tj ET
+0.20 g
+BT /F1 9.5 Tf 183.00 464.99 Td (Software & Website Development, Programming) Tj ET
+0.05 g
+BT /F2 9.2 Tf 48.00 428.49 Td (PROJECTS) Tj ET
+0.12 G 0.90 w
+48.00 422.49 m 547.28 422.49 l S
+0.05 g
+BT /F2 10.2 Tf 48.00 407.49 Td (AI Viva & Interview Preparation Coach) Tj ET
+0.34 g
+BT /F3 8.4 Tf 48.00 394.99 Td (Stack: React.js, Python, FastAPI, SQLite, AI) Tj ET
+0.20 g
+BT /F1 9.4 Tf 48.00 381.99 Td (An AI-powered platform that conducts mock viva and interviews, evaluates answers and generates performance) Tj ET
+0.20 g
+BT /F1 9.4 Tf 48.00 368.99 Td (reports.) Tj ET
+0.05 g
+BT /F2 10.2 Tf 48.00 347.99 Td (Musical Instrument Inventory System) Tj ET
+0.34 g
+BT /F3 8.4 Tf 48.00 335.49 Td (Stack: Python, Flask, HTML, CSS) Tj ET
+0.20 g
+BT /F1 9.4 Tf 48.00 322.49 Td (A web-based application for managing musical instrument inventory, stock and sales.) Tj ET
+0.05 g
+BT /F2 10.2 Tf 48.00 301.49 Td (Stack-Based Mobile Call Log System) Tj ET
+0.34 g
+BT /F3 8.4 Tf 48.00 288.99 Td (Stack: C) Tj ET
+0.20 g
+BT /F1 9.4 Tf 48.00 275.99 Td (A stack-based application to manage dialed, received and missed call records.) Tj ET
+0.05 g
+BT /F2 10.2 Tf 48.00 254.99 Td (Medicinal Plant Information and Analysis System) Tj ET
+0.34 g
+BT /F3 8.4 Tf 48.00 242.49 Td (Stack: Java, Swing, OOP) Tj ET
+0.20 g
+BT /F1 9.4 Tf 48.00 229.49 Td (An application that provides medicinal plant information, properties and uses with search and comparison features.) Tj ET
+0.05 g
+BT /F2 9.2 Tf 48.00 188.49 Td (ACHIEVEMENTS) Tj ET
+0.12 G 0.90 w
+48.00 182.49 m 547.28 182.49 l S
+0.05 g
+BT /F2 10.2 Tf 48.00 167.49 Td (Volleyball Achievement) Tj ET
+0.20 g
+BT /F1 9.4 Tf 58.00 153.99 Td (- State-level Volleyball Player.) Tj ET
+0.20 g
+BT /F1 9.4 Tf 58.00 140.99 Td (- State-level Volleyball Certificate Holder.) Tj ET
+0.05 g
+BT /F2 10.2 Tf 48.00 122.99 Td (Technical Achievements) Tj ET
+0.20 g
+BT /F1 9.4 Tf 58.00 109.49 Td (- Programming and software development projects.) Tj ET
+0.20 g
+BT /F1 9.4 Tf 58.00 96.49 Td (- Continuous learning in Java, Python and Web Development.) Tj ET
+0.72 G 0.50 w
+48.00 42.00 m 547.28 42.00 l S
+0.48 g
+BT /F1 8 Tf 48.00 28.00 Td (Harsh  |  Aspiring Software Developer  |  github.com/Harsh-1600) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000267 00000 n 
+0000004677 00000 n 
+0000004747 00000 n 
+0000004822 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4890
+%%EOF
